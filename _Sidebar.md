@@ -3,3 +3,4 @@
   - [Work logs](https://github.com/codestates/Biba-Client/wiki/Worklog)
   - [Team rules](https://github.com/codestates/Biba-Client/wiki/Team-Rules)
 - 기획
+  - [Requirements](https://github.com/codestates/Biba-Client/wiki/Requirements)
