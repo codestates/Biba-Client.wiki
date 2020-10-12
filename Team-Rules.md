@@ -2,7 +2,7 @@
 
 ### Issue sharing format
 
-#### Title - [Page Name] - \<Type\> + \<Detail\>
+#### Title: [Page Name] - \<Type\> + \<Detail\>
 + Page Name: 작업과 관련한 페이지 명시
 + Type: Feature, Update, Delete, Deploy 중 선택
 + Detail: 요약 설명
@@ -28,14 +28,16 @@
 <br/><br/>
 
 ### PR format
-+ Title - [Group] \<Type\> : \<File Name\>
++ Title: [Page Name] - \<Type\> + \<Detail\>
 
-  + Group: `front`, `back` 중 선택
-+ Body - 관련있는 issue 링크
+  + Page Name: 작업과 관련한 페이지 명시
+  + Type: Feature, Update, Delete, Deploy 중 선택
+  + Detail: 요약 설명
++ Body: 관련있는 issue 링크
 <br/><br/>
 
 ### Commit message format
-+ Title - \<Type\> + \<Detail\>
++ Title: \<Type\> + \<Detail\>
 
   + Type: Feature, Update, Delete, Deploy 중 선택
   + Detail: 요약 설명
@@ -44,9 +46,13 @@
 <br/><br/>
 
 ### Branch name format
-+ \<Page Name\> - \<Feature + Detail\> - \<Date\>
++ \<Page Name\> - \<Type + Detail\> - \<Date\>
 
-  + eg. `Login-SocialLoginUpdate-1012`
+  + Page Name: 작업과 관련한 페이지 명시
+  + Type: Feature, Update, Delete, Deploy 중 선택
+  + Detail: 요약 설명
+  + Date: 생성일 명시(월+일, 4 digits)  
+    &nbsp; &nbsp; - eg. `Login-UpdateSocialLogin-1012`
 <br/><br/>
 
 ### 변수명
@@ -58,8 +64,8 @@
 <br/><br/>
 
 ### Node & npm Version
-+ Node: 12.19.0
-+ npm: 6.14.8
++ Node: v12.19.0
++ npm: v6.14.8
 <br/><br/>
 
 ### lint & prettier
