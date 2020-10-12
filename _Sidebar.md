@@ -1,3 +1,4 @@
 - 홈
 - 팀
+  - [Team rules](https://github.com/codestates/Biba-Client/wiki/Team-Rules)
 - 기획
