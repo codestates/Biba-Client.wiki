@@ -2,7 +2,7 @@
 
 ### Issue sharing format
 
-#### Title: [Page Name] - \<Type\> + \<Detail\>
+#### Title: [Page Name] - \<Detail\>
 + Page Name: 작업과 관련한 페이지 명시
 + Type: Feature, Update, Delete, Deploy 중 선택
 + Detail: 요약 설명
