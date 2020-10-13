@@ -4,3 +4,4 @@
   - [Team rules](https://github.com/codestates/Biba-Client/wiki/Team-Rules)
 - 기획
   - [Requirements](https://github.com/codestates/Biba-Client/wiki/Requirements)
+  - [Wireframe](https://github.com/codestates/Biba-Client/wiki/Wireframe)
