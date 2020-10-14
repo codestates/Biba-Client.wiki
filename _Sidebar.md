@@ -5,3 +5,4 @@
 - 기획
   - [Requirements](https://github.com/codestates/Biba-Client/wiki/Requirements)
   - [Wireframe](https://github.com/codestates/Biba-Client/wiki/Wireframe)
+  - [Flowchart](https://github.com/codestates/Biba-Client/wiki/Flow-Chart)
