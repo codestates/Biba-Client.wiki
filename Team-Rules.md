@@ -2,16 +2,15 @@
 
 ### Issue sharing format
 
-#### Title: [Page Name] - \<Detail\>
+#### Title: [Page Name] \<Detail\>
 + Page Name: 작업과 관련한 페이지 명시
-+ Type: Feature, Update, Delete, Deploy 중 선택
 + Detail: 요약 설명
 
 #### Body(issue template과 동일합니다)
 
 > ### ISSUE
 > - Group: `Client` `Server` `SR`
-> - Type: `feature` `update` `delete` `deploy` `bug`
+> - Type: `in progress` `feature` `update` `delete` `deploy` `bug`
 > 
 > 1. detail
 > 2. detail
@@ -31,7 +30,7 @@
 + Title: [Page Name] - \<Type\> + \<Detail\>
 
   + Page Name: 작업과 관련한 페이지 명시
-  + Type: Feature, Update, Delete, Deploy 중 선택
+  + Type: In progress, Feature, Update, Delete, Deploy 중 선택
   + Detail: 요약 설명
 + Body: 관련있는 issue 링크
 <br/><br/>
@@ -39,7 +38,7 @@
 ### Commit message format
 + Title: \<Type\> + \<Detail\>
 
-  + Type: Feature, Update, Delete, Deploy 중 선택
+  + Type: In progress, Feature, Update, Delete, Deploy 중 선택
   + Detail: 요약 설명
 + message(not mandatory):
   + `content/component`: description(무엇을 + 이유)
@@ -49,7 +48,7 @@
 + \<Page Name\> - \<Type + Detail\> - \<Date\>
 
   + Page Name: 작업과 관련한 페이지 명시
-  + Type: Feature, Update, Delete, Deploy 중 선택
+  + Type: In progress, Feature, Update, Delete, Deploy 중 선택
   + Detail: 요약 설명
   + Date: 생성일 명시(월+일, 4 digits)  
     &nbsp; &nbsp; - eg. `Login-UpdateSocialLogin-1012`
