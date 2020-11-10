@@ -1,3 +1,6 @@
+### :beer: 프로젝트 소개 문서 [@notion](http://bit.ly/2JWO96J)
+
+
 ### 송지명
 
 - Role: Team Leader
