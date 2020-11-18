@@ -1,12 +1,12 @@
 ## Wireframe
 
 ### Mobile Application
-<img width="300" alt="001" src="https://user-images.githubusercontent.com/65945933/99467858-9c516780-2982-11eb-92f3-a2b2b56de90a.png">
-<img width="300" alt="002" src="https://user-images.githubusercontent.com/65945933/99467863-9f4c5800-2982-11eb-8541-bd8aeafbba18.png">
-<img width="300" alt="003" src="https://user-images.githubusercontent.com/65945933/99467864-9fe4ee80-2982-11eb-91b0-9c9e900ba11a.png">
-<img width="300" alt="004" src="https://user-images.githubusercontent.com/65945933/99467866-a07d8500-2982-11eb-8593-a73797bb8b01.png">
-<img width="300" alt="005_0" src="https://user-images.githubusercontent.com/65945933/99467869-a1161b80-2982-11eb-9868-1bc484e1a05d.png">
-<img width="300" alt="005_1" src="https://user-images.githubusercontent.com/65945933/99467870-a1aeb200-2982-11eb-8908-3d68ce84eeea.png">
+<img width="280" alt="001" src="https://user-images.githubusercontent.com/65945933/99467858-9c516780-2982-11eb-92f3-a2b2b56de90a.png">
+<img width="280" alt="002" src="https://user-images.githubusercontent.com/65945933/99467863-9f4c5800-2982-11eb-8541-bd8aeafbba18.png">
+<img width="280" alt="003" src="https://user-images.githubusercontent.com/65945933/99467864-9fe4ee80-2982-11eb-91b0-9c9e900ba11a.png">
+<img width="280" alt="004" src="https://user-images.githubusercontent.com/65945933/99467866-a07d8500-2982-11eb-8593-a73797bb8b01.png">
+<img width="280" alt="005_0" src="https://user-images.githubusercontent.com/65945933/99467869-a1161b80-2982-11eb-9868-1bc484e1a05d.png">
+<img width="280" alt="005_1" src="https://user-images.githubusercontent.com/65945933/99467870-a1aeb200-2982-11eb-8908-3d68ce84eeea.png">
 
 <br/>
 
