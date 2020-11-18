@@ -1,7 +1,7 @@
 ### 검색
 <img width="600" alt="검색" src="https://user-images.githubusercontent.com/65945933/98702283-890c2e00-23bd-11eb-82ad-96f5a39a0528.gif">
 
-### 리스트
+### 리스트 - 오늘의 맥주, 카테고리 리스트
 <img width="600" alt="리스트 전체 + 비회원" src="https://user-images.githubusercontent.com/65945933/98702943-5878c400-23be-11eb-895b-2104c603c169.gif">
 
 ### 리스트 - 나의 보관함
